@@ -2,6 +2,10 @@
 
 A hands-on security engineering lab demonstrating credential exposure detection, remediation and automated prevention in a Git development workflow.
 
+## Technical playbook
+
+[Read the complete step-by-step implementation playbook](docs/PLAYBOOK.md), including PowerShell commands, command rationale, troubleshooting, test results and interview questions.
+
 ## Overview
 
 Hardcoded API keys, passwords and access tokens can expose cloud and application resources to unauthorized access. This lab applies shift-left security by detecting secrets before they are committed and validating remediation before publication.
