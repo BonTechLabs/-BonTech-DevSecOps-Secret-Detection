@@ -1,0 +1,3 @@
+#!/bin/sh
+echo "BonTech: Running automated secret detection..."
+exec gitleaks git --pre-commit --staged --redact=100 --verbose
